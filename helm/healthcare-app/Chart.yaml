@@ -1,0 +1,5 @@
+apiVersion: v2
+name: healthcare-app
+description: Healthcare Patient Management Spring Boot application
+version: 0.1.0
+appVersion: "1.0.0"

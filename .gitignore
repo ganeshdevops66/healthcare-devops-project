@@ -1,0 +1,10 @@
+target/
+*.log
+*.class
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.DS_Store
+.idea/
+.vscode/
